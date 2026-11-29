@@ -488,6 +488,7 @@ There are so many places to learn how to build AI agents! Here are some course a
 - [Agentic Design Patterns built with Autogen](https://www.deeplearning.ai/short-courses/ai-agentic-design-patterns-with-autogen/)
 - [Agents Tools & Function Calling with Amazon Bedrock](https://www.youtube.com/watch?app=desktop&v=2L_XE6g3atI)
 - [AI Agents in LangGraph DeepLearning.AI](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)
+- [Build an AI Agent in Python From Scratch by BlogLLM](https://blogllm.com/courses/build-ai-agents-python)
 - [Building Agnetic RAG with LlamaIndex](https://www.deeplearning.ai/short-courses/building-agentic-rag-with-llamaindex/)
 - [Building RAG agents with LLMs NVIDIA](https://learn.nvidia.com/courses/course-detail?course_id=course-v1:DLI+S-FX-15+V1)
 - [Creating AI Agent Data Pipelines with Amazon Bedrock Agents](https://www.youtube.com/watch?v=kJEr7eFQSJw)
